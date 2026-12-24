@@ -7,7 +7,8 @@
 ![raylib](https://img.shields.io/badge/raylib-101010?style=flat-square&logo=raylib&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-101010?style=flat-square&logo=pandas&logoColor=white)
 
-Learning C++ and Python by building things. 
+i like building things
+
 <p>
   <a href="https://github.com/wymoha/financeproject-wip-"><img alt="Market Simulator repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=wymoha&repo=financeproject-wip-&bg_color=080808&title_color=ffffff&text_color=ececec&icon_color=ffffff&border_color=262626"></a>
   <a href="https://github.com/wymoha/fundamental-value-screener"><img alt="Sector Value Screener repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=wymoha&repo=fundamental-value-screener&bg_color=080808&title_color=ffffff&text_color=ececec&icon_color=ffffff&border_color=262626"></a>
